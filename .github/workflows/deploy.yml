@@ -1,4 +1,4 @@
-name: Deploy Website CI/CD
+name: 2405007_WEBSITE_TUGAS
 
 on:
   push:
